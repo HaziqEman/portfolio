@@ -81,7 +81,8 @@ const html = `<!doctype html>
   <div class="contact">
     Batu Gajah, Perak &nbsp;|&nbsp;
     <a href="mailto:aziqa252@gmail.com">aziqa252@gmail.com</a> &nbsp;|&nbsp;
-    <a href="https://github.com/HaziqEman">github.com/HaziqEman</a> &nbsp;|&nbsp;
+    <a href="https://haziqaiman.vercel.app">haziqaiman.vercel.app</a> &nbsp;|&nbsp;
+    <a href="https://github.com/HaziqEman">github.com/HaziqEman</a><br />
     Open to roles in Kuala Lumpur &amp; Selangor
   </div>
 
