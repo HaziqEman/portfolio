@@ -92,7 +92,8 @@ const html = `<!doctype html>
   <h2>Professional Summary</h2>
   <p>
     Computer Science (Netcentric Computing) student at UiTM (CGPA 3.82) building Laravel web apps, Flutter mobile apps,
-    and practical AI tools. Certified Penetration Tester (CPT) and NASA Space Apps 2026 Bronze Award winner.
+    and practical AI tools. Certified Penetration Tester (CPT) and NASA Space Apps 2026 Bronze Award winner. Eager to
+    learn new technologies, grow with experienced engineering teams, and contribute to real-world software.
   </p>
 
   <h2>Education</h2>
