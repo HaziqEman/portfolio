@@ -16,61 +16,64 @@ const html = `<!doctype html>
   <meta charset="utf-8" />
   <title>Muhammad Haziq Aiman bin Bahari — Resume</title>
   <style>
-    @page { size: A4; margin: 9mm 12mm; }
+    @page { size: A4; margin: 10.5mm 12.5mm; }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 8.45pt;
-      line-height: 1.26;
+      font-family: Calibri, 'Segoe UI', Arial, sans-serif;
+      font-size: 9.45pt;
+      line-height: 1.28;
       color: #111827;
     }
     h1 {
       margin: 0;
-      font-size: 14.5pt;
+      font-size: 17.5pt;
       font-weight: 700;
       text-align: center;
-      letter-spacing: 0.2px;
+      letter-spacing: 0.4px;
+      color: #0f172a;
     }
     .contact {
-      margin: 2px 0 5px;
+      margin: 3pt 0 2pt;
       text-align: center;
-      font-size: 8.2pt;
-      color: #374151;
+      font-size: 9.2pt;
+      line-height: 1.36;
+      color: #334155;
     }
     .contact a { color: #1d4ed8; text-decoration: none; }
     h2 {
-      margin: 7px 0 3px;
-      padding-bottom: 1.5px;
-      font-size: 9pt;
+      margin: 8.5pt 0 3.5pt;
+      padding-bottom: 1.6pt;
+      font-size: 10.1pt;
       font-weight: 700;
-      letter-spacing: 0.35px;
+      letter-spacing: 0.55px;
       text-transform: uppercase;
-      border-bottom: 1.1px solid #111827;
+      color: #0f172a;
+      border-bottom: 1.2pt solid #1e293b;
     }
-    p { margin: 1.5px 0; }
+    p { margin: 1.5pt 0; }
+    .entry { margin-top: 4.5pt; }
+    .entry:first-of-type { margin-top: 2pt; }
     .row {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 10px;
-      margin-top: 3.5px;
+      gap: 10pt;
     }
-    .role { font-weight: 700; font-size: 8.7pt; }
-    .meta { font-size: 8.1pt; color: #374151; white-space: nowrap; }
-    .sub { font-size: 8.1pt; color: #374151; font-style: italic; margin: 0.5px 0 1.5px; }
-    .tech { font-size: 8pt; color: #1f2937; margin: 0.5px 0 1.5px; }
-    .tech b { font-weight: 700; }
+    .role { font-weight: 700; font-size: 10pt; color: #0f172a; }
+    .meta { font-size: 9.15pt; color: #475569; white-space: nowrap; }
+    .sub { font-size: 9.2pt; color: #475569; font-style: italic; margin: 1pt 0 1pt; }
+    .tech { font-size: 9.05pt; color: #334155; margin: 1pt 0 2.2pt; }
     .tech a { color: #1d4ed8; text-decoration: none; }
-    ul { margin: 1.5px 0 2.5px 15px; padding: 0; }
-    li { margin-bottom: 1.2px; }
-    .skills p { margin: 1.2px 0; font-size: 8.25pt; }
+    ul { margin: 2pt 0 0 14pt; padding: 0; }
+    li { margin-bottom: 2.6pt; }
+    .skills p { margin: 2pt 0; font-size: 9.55pt; }
     .note {
-      margin-top: 7px;
-      padding-top: 4px;
-      border-top: 0.8px solid #d1d5db;
-      font-size: 7.8pt;
-      color: #4b5563;
+      margin-top: 10pt;
+      padding-top: 5pt;
+      border-top: 0.75pt solid #cbd5e1;
+      font-size: 8.8pt;
+      color: #64748b;
       text-align: center;
       font-style: italic;
     }
@@ -81,105 +84,114 @@ const html = `<!doctype html>
   <div class="contact">
     Batu Gajah, Perak &nbsp;|&nbsp;
     <a href="mailto:aziqa252@gmail.com">aziqa252@gmail.com</a> &nbsp;|&nbsp;
-    <a href="https://haziqaiman.vercel.app">haziqaiman.vercel.app</a> &nbsp;|&nbsp;
-    <a href="https://github.com/HaziqEman">github.com/HaziqEman</a><br />
-    Open to roles in Kuala Lumpur &amp; Selangor
+    Open to roles in Kuala Lumpur &amp; Selangor<br />
+    Portfolio: <a href="https://haziqaiman.vercel.app">haziqaiman.vercel.app</a> &nbsp;|&nbsp;
+    GitHub: <a href="https://github.com/HaziqEman">github.com/HaziqEman</a>
   </div>
 
   <h2>Professional Summary</h2>
   <p>
-    Computer Science (Netcentric Computing) student at UiTM (CGPA 3.82) with hands-on experience in Laravel web
-    development, Flutter mobile apps, and Python-based AI services. Certified Penetration Tester (CPT) and NASA Space
-    Apps Challenge 2026 Bronze Award winner. Continuously deepening applied AI skills (RAG, transformer fine-tuning,
-    and LLM integration) and seeking software engineering opportunities.
+    Computer Science (Netcentric Computing) student at UiTM (CGPA 3.82) building Laravel web apps, Flutter mobile apps,
+    and practical AI tools. Certified Penetration Tester (CPT) and NASA Space Apps 2026 Bronze Award winner.
   </p>
 
   <h2>Education</h2>
-  <div class="row">
-    <span class="role">Bachelor of Computer Science (Hons.) in Netcentric Computing</span>
-    <span class="meta">Sep 2025 – Present</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">Bachelor of Computer Science (Hons.) in Netcentric Computing</span>
+      <span class="meta">Sep 2025 – Present</span>
+    </div>
+    <p class="sub">Universiti Teknologi MARA (UiTM) &nbsp;|&nbsp; Current CGPA: 3.82</p>
   </div>
-  <p class="sub">Universiti Teknologi MARA (UiTM) &nbsp;|&nbsp; Current CGPA: 3.82</p>
-
-  <div class="row">
-    <span class="role">Diploma in Computer Science</span>
-    <span class="meta">Oct 2022 – Mar 2025</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">Diploma in Computer Science</span>
+      <span class="meta">Oct 2022 – Mar 2025</span>
+    </div>
+    <p class="sub">UiTM Cawangan Perak, Kampus Tapah &nbsp;|&nbsp; CGPA: 3.60</p>
   </div>
-  <p class="sub">UiTM Cawangan Perak, Kampus Tapah &nbsp;|&nbsp; CGPA: 3.60</p>
 
   <h2>Technical Skills</h2>
   <div class="skills">
-    <p><b>Programming Languages:</b> PHP, Python, C#, JavaScript, Kotlin, Java, C++, SQL, HTML, CSS</p>
-    <p><b>Frameworks &amp; Libraries:</b> Laravel, Livewire, Flutter, .NET 8, Entity Framework Core, React, Tailwind CSS, Vite, FastAPI</p>
-    <p><b>AI / Machine Learning:</b> PyTorch, scikit-learn, Hugging Face, sentence-transformers, pandas, Gemini API, Ollama, RAG</p>
-    <p><b>Tools &amp; Databases:</b> Git, GitLab, Docker, PostgreSQL (Neon), MySQL, SQL Server, SQLite, Postman, Swagger, Google Maps SDK</p>
-    <p><b>Languages:</b> Malay (Native), English (Proficient)</p>
+    <p><strong>Programming Languages:</strong> PHP, Python, C#, JavaScript, Kotlin, Java, C++, SQL, HTML, CSS</p>
+    <p><strong>Frameworks &amp; Libraries:</strong> Laravel, Livewire, Flutter, .NET 8, Entity Framework Core, React, Tailwind CSS, Vite, FastAPI</p>
+    <p><strong>AI &amp; Machine Learning:</strong> PyTorch, scikit-learn, Hugging Face, sentence-transformers, pandas, Gemini API, Ollama, RAG</p>
+    <p><strong>Tools &amp; Databases:</strong> Git, GitLab, Docker, PostgreSQL (Neon), MySQL, SQL Server, SQLite, Postman, Swagger, Google Maps SDK</p>
+    <p><strong>Languages:</strong> Malay (Native), English (Proficient)</p>
   </div>
 
   <h2>Work Experience</h2>
-  <div class="row">
-    <span class="role">Web Developer Intern — 2en Apps Sdn. Bhd., Cyberjaya</span>
-    <span class="meta">Sep 2024 – Feb 2025</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">Web Developer Intern — 2en Apps Sdn. Bhd., Cyberjaya</span>
+      <span class="meta">Sep 2024 – Feb 2025</span>
+    </div>
+    <p class="tech"><strong>Tech:</strong> C#, .NET 8, Entity Framework Core, SQL Server, Open XML SDK, Swagger, Postman, GitLab</p>
+    <ul>
+      <li>Generated EF Core models from SQL Server and checked keys, field types, and seed data against team standards.</li>
+      <li>Built a C# Open XML tool to export Word requirement tables to Excel and flag formatting errors for analysts.</li>
+      <li>Tested REST APIs in Swagger, bulk-updated GitLab tickets via Postman, and supported web dev and planning.</li>
+    </ul>
   </div>
-  <p class="tech"><b>Tech:</b> C#, .NET 8, Entity Framework Core, SQL Server, Open XML SDK, Swagger, Postman, GitLab</p>
-  <ul>
-    <li>Generated data models from an existing SQL Server database using EF Core Power Tools, adapted them to company standards, and validated keys, data types, and seed data.</li>
-    <li>Developed a C# tool with the Open XML SDK to extract Business Requirement Specification tables from Word into Excel and reported formatting errors to Business Analysts.</li>
-    <li>Tested APIs with Swagger, bulk-updated GitLab issues using Postman, and assisted with website development, system design, and scheduling.</li>
-  </ul>
 
   <h2>Projects</h2>
-  <div class="row">
-    <span class="role">E-Logbook System with AI-Assisted Writing and Reminders (Catat)</span>
-    <span class="meta">Final Year Project</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">E-Logbook System (Catat)</span>
+      <span class="meta">Final Year Project</span>
+    </div>
+    <p class="tech"><strong>Tech:</strong> PHP, Laravel, Livewire, Flutter, Python, FastAPI, PyTorch, Gemini API &nbsp;|&nbsp; <a href="https://github.com/HaziqEman/ElogBookSystem">github.com/HaziqEman/ElogBookSystem</a></p>
+    <ul>
+      <li>Built a 4-role portal (Student, Lecturer, Supervisor, Admin) and Flutter app for daily logs, attendance, and review.</li>
+      <li>Added real-time chat, push reminders, AI drafting, weekly summaries, and UiTM Appendix A PDF/Excel exports.</li>
+      <li>Linked Laravel to a Python FastAPI service with fine-tuned models trained on 1,000 real entries to check text.</li>
+    </ul>
   </div>
-  <p class="tech"><b>Tech:</b> PHP, Laravel, Livewire, Flutter, Tailwind CSS, Python, FastAPI, PyTorch, Gemini API &nbsp;|&nbsp; <a href="https://github.com/HaziqEman/ElogBookSystem">github.com/HaziqEman/ElogBookSystem</a></p>
-  <ul>
-    <li>Built a four-role internship platform (Student, Lecturer, Supervisor, Admin) covering activity records, attendance, calendar, attachments, and supervisor verification.</li>
-    <li>Implemented real-time chat, Web Push reminders, AI drafting, weekly summaries, and formatted UiTM Appendix A PDF/Excel exports alongside a Flutter mobile app.</li>
-    <li>Built a Python text-checking service integrated with Laravel using hybrid and fine-tuned multilingual transformers trained on 1,000 real logbook entries.</li>
-  </ul>
 
-  <div class="row">
-    <span class="role">MindVault — AI Personal Knowledge Assistant</span>
-    <span class="meta">Personal AI Project</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">MindVault — AI Personal Knowledge Assistant</span>
+      <span class="meta">Personal Project</span>
+    </div>
+    <p class="tech"><strong>Tech:</strong> Laravel, React, Python, FastAPI, Ollama, MySQL &nbsp;|&nbsp; <a href="https://github.com/HaziqEman/mindvault">github.com/HaziqEman/mindvault</a></p>
+    <ul>
+      <li>Built a document assistant with semantic embeddings and local Ollama Qwen Q&amp;A grounded in uploaded files (RAG).</li>
+      <li>Added a knowledge graph connecting entities and topics across documents for clearer search and exploration.</li>
+    </ul>
   </div>
-  <p class="tech"><b>Tech:</b> Laravel, React, Python, FastAPI, Sentence Transformers, Ollama, MySQL &nbsp;|&nbsp; <a href="https://github.com/HaziqEman/mindvault">github.com/HaziqEman/mindvault</a></p>
-  <ul>
-    <li>Developed an AI document assistant that processes uploads, generates semantic embeddings, and enables context-aware question answering.</li>
-    <li>Integrated a locally hosted Qwen model via Ollama with a Retrieval-Augmented Generation (RAG) pipeline grounded in uploaded documents.</li>
-    <li>Built a knowledge graph linking entities, concepts, and relationships across documents for visual exploration and graph-enhanced retrieval.</li>
-  </ul>
 
-  <div class="row">
-    <span class="role">Hazard Reporter</span>
-    <span class="meta">Group Project</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">Hazard Reporter</span>
+      <span class="meta">Group Project</span>
+    </div>
+    <p class="tech"><strong>Tech:</strong> Kotlin (MVVM), Laravel 12, Google Maps SDK, Geocoding API &nbsp;|&nbsp; <a href="https://github.com/HaziqEman/HazardApp">github.com/HaziqEman/HazardApp</a></p>
+    <ul>
+      <li>Built a team Android app for reporting hazards with GPS pins, paired with a Laravel admin map dashboard.</li>
+    </ul>
   </div>
-  <p class="tech"><b>Tech:</b> Kotlin (MVVM), Laravel 12, Google Maps SDK, Geocoding API &nbsp;|&nbsp; <a href="https://github.com/HaziqEman/HazardApp">github.com/HaziqEman/HazardApp</a></p>
-  <ul>
-    <li>Built in a team: a hazard reporting Android app paired with a Laravel admin dashboard and map-based incident locations.</li>
-  </ul>
 
   <h2>Hackathons &amp; Awards</h2>
-  <div class="row">
-    <span class="role">A.R.E.S. Tactical EVA Navigator — NASA Space Apps Challenge 2026 (Bronze Award)</span>
-    <span class="meta">14 – 15 Nov 2026</span>
+  <div class="entry">
+    <div class="row">
+      <span class="role">A.R.E.S. Tactical EVA Navigator — NASA Space Apps 2026 (Bronze Award)</span>
+      <span class="meta">Nov 2026</span>
+    </div>
+    <p class="tech"><strong>Tech:</strong> React, Vite, Tailwind CSS, Leaflet, Python, Vercel &nbsp;|&nbsp; <a href="https://github.com/Ac-Ey/mars_bar">github.com/Ac-Ey/mars_bar</a> &nbsp;|&nbsp; <a href="https://mars-bar.vercel.app">mars-bar.vercel.app</a></p>
+    <ul>
+      <li>Built a Mars spacewalk safety planner using USGS terrain slope data, A* safe-route finding, and oxygen tracking.</li>
+    </ul>
   </div>
-  <p class="tech"><b>Tech:</b> React, Vite, Tailwind CSS, JavaScript, Leaflet, Python, Vercel &nbsp;|&nbsp; <a href="https://github.com/Ac-Ey/mars_bar">github.com/Ac-Ey/mars_bar</a></p>
-  <ul>
-    <li>Built in a team: a Mars spacewalk map and safety planner for a 1 km square of Jezero Crater using slope hazards derived from USGS HiRISE terrain data.</li>
-    <li>Features A* route planning around steep terrain, simulated oxygen budgeting, emergency rerouting, and rover image feed.</li>
-  </ul>
 
   <h2>Certifications</h2>
   <ul>
-    <li><b>Certified Penetration Tester (CPT)</b> — CyberSecurity Malaysia (Global ACE), No. GAS-CPT-480 &nbsp;|&nbsp; Apr 2026 – Apr 2029</li>
-    <li><b>Krifth Hackathon 2026 (Participation)</b> — Team Lobster Snipers, No. KRF-HK26-84046 &nbsp;|&nbsp; 31 Oct – 3 Nov 2026</li>
-    <li><b>Introduction to IoT and Digital Transformation</b> — Cisco Networking Academy (UiTM Perlis) &nbsp;|&nbsp; Feb 2026</li>
-    <li><b>CCNA: Introduction to Networks (course completion)</b> — Cisco Networking Academy (UiTM Perlis) &nbsp;|&nbsp; Oct 2025</li>
+    <li><strong>Certified Penetration Tester (CPT)</strong> — CyberSecurity Malaysia (Global ACE), No. GAS-CPT-480 (Apr 2026 – Apr 2029)</li>
+    <li><strong>Krifth Hackathon 2026 (Participation)</strong> — Team Lobster Snipers, No. KRF-HK26-84046 (Oct – Nov 2026)</li>
+    <li><strong>Introduction to IoT and Digital Transformation</strong> — Cisco Networking Academy, UiTM Perlis (Feb 2026)</li>
+    <li><strong>CCNA: Introduction to Networks</strong> — Cisco Networking Academy, UiTM Perlis (Oct 2025)</li>
   </ul>
 
-  <div class="note">Phone number, full certificate originals, and academic references available upon direct request.</div>
+  <div class="note">Phone number, certificate originals, and academic references available upon direct request.</div>
 </body>
 </html>`;
 
