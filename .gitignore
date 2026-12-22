@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.audit/
+.vercel/
+.env
+.env.*
+*.local

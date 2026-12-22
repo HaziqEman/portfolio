@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "InstrumentSans";
+  src: url("/fonts/InstrumentSans-Variable.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/Jost-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SourceCodePro";
+  src: url("/fonts/SourceCodePro-Variable.ttf") format("truetype");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --canvas: #fafaf7;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --line: #e2e8f0;
+  --cobalt: #2f5bff;
+  --cobalt-dark: #1e3fbf;
+  --cobalt-soft: #eef2ff;
+  --emerald: #10b981;
+  --emerald-soft: #ecfdf5;
+  --nav-dark: #111827;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --font-display: "Jost", "InstrumentSans", system-ui, sans-serif;
+  --font-body: "InstrumentSans", system-ui, -apple-system, sans-serif;
+  --font-mono: "SourceCodePro", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-body);
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--canvas);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--cobalt);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+.press-btn {
+  transition: transform 160ms var(--ease-out), background-color 180ms ease,
+    border-color 180ms ease, color 180ms ease, box-shadow 200ms var(--ease-out);
+}
+
+.press-btn:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hover-lift {
+    transition: transform 240ms var(--ease-out), box-shadow 240ms var(--ease-out),
+      border-color 200ms ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 44px -18px rgba(15, 23, 42, 0.16);
+  }
+}
+
+/* Marquee ticker */
+@keyframes marqueeSlide {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeSlide 30s linear infinite;
+}
+
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Titanium iPhone hotspot pulse & tap ripple */
+@keyframes pulseSpot {
+  0% {
+    box-shadow: 0 0 0 0 rgba(47, 91, 255, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 9px rgba(47, 91, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(47, 91, 255, 0);
+  }
+}
+
+.phone-hotspot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  border: 2px solid rgba(47, 91, 255, 0.85);
+  animation: pulseSpot 1.9s ease-out infinite;
+}
+
+.phone-hotspot.subtle::after {
+  opacity: 0.45;
+  border-width: 1.5px;
+}
+
+@keyframes rippleOut {
+  from {
+    transform: translate(-50%, -50%) scale(0.3);
+    opacity: 0.9;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(1.65);
+    opacity: 0;
+  }
+}
+
+.tap-ripple {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 2.5px solid var(--cobalt);
+  background: rgba(47, 91, 255, 0.16);
+  pointer-events: none;
+  z-index: 32;
+  animation: rippleOut 420ms var(--ease-out) forwards;
+}
+
+@keyframes caretBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.typing-caret {
+  display: inline-block;
+  width: 1.6px;
+  height: 1.15em;
+  background: #0058bc;
+  vertical-align: text-bottom;
+  margin-left: 1px;
+  animation: caretBlink 0.8s step-end infinite;
+}
+
+@keyframes shimmerSweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+.ai-shimmer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 26;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(47, 91, 255, 0.25),
+    rgba(255, 255, 255, 0.48),
+    transparent
+  );
+  animation: shimmerSweep 520ms var(--ease-out) forwards;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track,
+  .phone-hotspot::after,
+  .typing-caret,
+  .tap-ripple,
+  .ai-shimmer {
+    animation: none !important;
+  }
+
+  .press-btn:active,
+  .hover-lift:hover {
+    transform: none !important;
+  }
+}

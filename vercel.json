@@ -1,0 +1,27 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/downloads/catat-android.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Catat-Android.apk\""
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/((?!assets|certs|downloads|fonts|photos|screens|web-screens|catat-icon\\.png|catat-phone-screen-60fps\\.mp4|Haziq-Aiman-Resume\\.pdf).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
