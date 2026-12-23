@@ -116,6 +116,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['Laravel', 'React', 'Python', 'FastAPI', 'Sentence Transformers', 'Ollama', 'MySQL'],
     image: '/photos/mv.png',
     imageAlt: 'Structured planning whiteboard representing MindVault knowledge graph workflows',
+    liveUrl: 'https://mindvault-l6y2.onrender.com',
     repoUrl: 'https://github.com/HaziqEman/mindvault',
     repoLabel: 'GitHub Repo',
   },
